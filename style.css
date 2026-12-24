@@ -1,0 +1,47 @@
+body {
+    background-color: lightblue;
+    margin: 0;
+    padding: 20px;
+    font-family: poppins, sans-serif;
+}
+
+
+
+
+
+
+#table  tbody tr:hover td{
+    border:2px solid black;
+    margin: 0px;
+    padding:20px;
+    text-align:center;
+    height: 50vh;
+    width: 100%px;
+    border-collapse: collapse;
+    background-color: rgba(231, 235, 237, 0.926);
+}
+
+th,
+td {
+    font-style: poppins, sans-serif;
+    margin: 20px;
+    padding: 50%;
+    border: 1px solid black;
+}
+
+th {
+    background-color: blue;
+}
+tbody tr:nth-child(odd) {
+    background-color: green;
+
+
+ }
+ tbody tr:nth-child(even) {
+    background-color: yellow;
+ }
+ tbody tr:hover {
+    background-color: rgb(191, 0, 255);
+    cursor: pointer;
+ }
+ 
